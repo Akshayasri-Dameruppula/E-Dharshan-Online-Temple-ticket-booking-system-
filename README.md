@@ -11,4 +11,4 @@ This is a web-based application that allows users to book temple darshan tickets
 ## Technologies Used
 - Django
 - HTML, CSS
-- MySQL
+- Sqlite3
